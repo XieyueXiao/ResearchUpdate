@@ -646,3 +646,11 @@ Searched target journals via 10 web search queries for gut microbiome papers sin
 - a rectal-cancer radiotherapy diversity item with no journal identified
 
 nature.com is outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-11-29] FETCH daily scan → created wiki/changelog/fetch-2026-11-29.md
+Searched target journals via 10 web search queries for gut microbiome papers since the 2026-11-28 fetch. One new paper recorded: a *Nature Communications* study identifying the sRNA IroR as a regulator of iron homeostasis, capsule expression and host-mucus colonization in *Bacteroides thetaiotaomicron* (DOI 10.1038/s41467-026-79554-x, Vanderbilt/HIRI, press release 2026-11-27). Notes:
+- the carried-over *F. nucleatum* 2-hydroxybutyrate → ETBF item could not be confirmed in *Nature Microbiology*; its attribution now looks doubtful
+- GutBiomeDB (PubMed 42984449) still needs its journal and DOI resolved
+- the small-intestine review, zinc-deficiency and rectal-cancer radiotherapy items remain unconfirmed
+
+nature.com, phys.org, news.vumc.org and pubmed.ncbi.nlm.nih.gov are outside the allowed network domains, so findings rely on WebSearch snippets.
