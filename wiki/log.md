@@ -654,3 +654,12 @@ Searched target journals via 10 web search queries for gut microbiome papers sin
 - the small-intestine review, zinc-deficiency and rectal-cancer radiotherapy items remain unconfirmed
 
 nature.com, phys.org, news.vumc.org and pubmed.ncbi.nlm.nih.gov are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-01] FETCH daily scan → created wiki/changelog/fetch-2026-12-01.md
+Searched target journals via 11 web search queries for gut microbiome papers since the 2026-11-29 fetch (no fetch recorded for 2026-11-30). One new paper recorded: a *Microbiome* study (Keller, Nishijima et al., EMBL/MICROB-PREDICT) that re-derives enterotypes from 16,193 metagenomes across 38 countries and introduces an Enterotype Dysbiosis Score (DOI 10.1186/s40168-026-02531-5, published 2026-11-30). Catch-up leads not yet recorded:
+- two *Gut Microbes* mouse studies (cognition-associated microbiota via arginine/pterin metabolism; late-life microbiome depletion reducing frailty)
+- a *Cell Reports Medicine* disease-index paper (off-list)
+
+Also noted: an *iMeta* IBD citizen-science study (below threshold). GutBiomeDB is now attributed to *NAR*, DOI still pending.
+
+doi.org, scienmag.com and knowridge.com are outside the allowed network domains, so findings rely on WebSearch snippets.
