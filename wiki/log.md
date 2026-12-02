@@ -663,3 +663,13 @@ Searched target journals via 11 web search queries for gut microbiome papers sin
 Also noted: an *iMeta* IBD citizen-science study (below threshold). GutBiomeDB is now attributed to *NAR*, DOI still pending.
 
 doi.org, scienmag.com and knowridge.com are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-02] FETCH daily scan → created wiki/changelog/fetch-2026-12-02.md
+Ran 10 web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-01 fetch. One new paper recorded: a *Cell* study (reported from Peking University) resolving the bacterial bilirubin → stercobilinogen relay, showing reduced stercobilinogen-producing capacity in MASLD patients (69 vs 41 controls), a sig-SBG sigma-factor mechanism in *Parabacteroides distasonis*, microbiota-dependent protection in two MASH mouse models, and an engineered probiotic (MEc30-SBG). Journal attribution rests on the ScienceDirect PII and a December 2026 listing; title, authors and DOI still need confirmation.
+
+New leads not previously recorded:
+- *Cell Host & Microbe* (~2026-10-22, out of window): microbial inositol phosphates from dietary phytate time nutrient absorption via epithelial HDAC3/PGC-1α; recirculated in news on 2026-12-01.
+- A widely covered gut microbiome "dark matter" review (2026-12-01) whose journal no snippet named — needs one targeted search.
+- An *npj Biofilms and Microbiomes* zinc-biofortified maize RCT (off-list) that may resolve the zinc-deficiency item flagged in earlier fetches.
+
+PubMed E-utilities, medicalxpress.com, sciencedirect.com and dailymaverick.co.za are outside the allowed network domains, so findings rely on WebSearch snippets.
