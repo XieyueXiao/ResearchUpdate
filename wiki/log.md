@@ -673,3 +673,15 @@ New leads not previously recorded:
 - An *npj Biofilms and Microbiomes* zinc-biofortified maize RCT (off-list) that may resolve the zinc-deficiency item flagged in earlier fetches.
 
 PubMed E-utilities, medicalxpress.com, sciencedirect.com and dailymaverick.co.za are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-03] FETCH daily scan → created wiki/changelog/fetch-2026-12-03.md
+Ran 8 web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-02 fetch. **No new target-journal papers in the window.** Off-list items published in the window: a *Frontiers in Microbiology* rectal-cancer chemoradiotherapy pilot (n = 13, no associations surviving correction — likely resolves the long-standing "rectal-cancer radiotherapy" lead as off-list) and a *Translational Psychiatry* rat PTSD-model study.
+
+Lead housekeeping:
+- The gut microbiome "dark matter" review still cannot be matched to a journal after a second targeted search; recommend dropping unless a named citation appears.
+- The *npj Biofilms and Microbiomes* zinc-biofortified maize RCT (doi:10.1038/s41522-026-01194-2) is confirmed and should close the earlier "zinc-deficiency" item (off-list).
+- The *Cell* bilirubin → stercobilinogen MASLD study from yesterday gained independent confirmation (Peking University, 69/41 cohort, HitMind platform, engineered *E. coli*); title and DOI still unconfirmed.
+- UPF/species-level claim circulating in news ("398 species") traces only to a Harvard Chan conference poster — not peer-reviewed, do not ingest.
+- Unchanged unconfirmed items: *Nat Rev Microbiol* small-intestine review, GutBiomeDB *NAR* DOI, two *Gut Microbes* mouse studies, *F. nucleatum* 2-hydroxybutyrate → ETBF.
+
+PubMed E-utilities, medicalxpress.com and sciencedirect.com are outside the allowed network domains, so findings rely on WebSearch snippets.
