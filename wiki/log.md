@@ -685,3 +685,14 @@ Lead housekeeping:
 - Unchanged unconfirmed items: *Nat Rev Microbiol* small-intestine review, GutBiomeDB *NAR* DOI, two *Gut Microbes* mouse studies, *F. nucleatum* 2-hydroxybutyrate → ETBF.
 
 PubMed E-utilities, medicalxpress.com and sciencedirect.com are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-04] FETCH daily scan → created wiki/changelog/fetch-2026-12-04.md
+Ran 10 web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-03 fetch. **No new target-journal papers in the window.**
+
+Lead housekeeping:
+- The "dark matter" review is now attributed to *Microbiome and One Health* (off-list), so that lead is closed.
+- Found an unrecorded *Gut Microbes* paper from September 2026 (flatulence, *F. prausnitzii*, *B. longum* CCFM1319 RCT). It's outside the window and noted as an optional back-fill.
+- The *Nat Commun* BilV paper's Dec 1 listing duplicates the September record.
+- The fermented-foods-in-women review (11 RCTs, n = 842) and the "composite health biomarker" paper (PMID 42622381) are still unconfirmed.
+
+PubMed E-utilities, medicalxpress.com and sciencedirect.com are outside the allowed network domains, so findings rely on WebSearch snippets.
