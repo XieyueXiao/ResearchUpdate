@@ -696,3 +696,14 @@ Lead housekeeping:
 - The fermented-foods-in-women review (11 RCTs, n = 842) and the "composite health biomarker" paper (PMID 42622381) are still unconfirmed.
 
 PubMed E-utilities, medicalxpress.com and sciencedirect.com are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-05] FETCH daily scan → created wiki/changelog/fetch-2026-12-05.md
+Ran 11 web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-04 fetch. **No new target-journal papers in the window.**
+
+Lead housekeeping:
+- The MS quantitative microbiome profiling paper (*Gut Microbes*, Pauwels et al.) resurfaced via news coverage, but it was already recorded in June/July.
+- The CMU/Pitt feeding-schedule coverage maps to the recorded *Cell Host & Microbe* HDAC3 paper.
+- The Yale *PRX Life* niche-dimensionality paper and the *Nature Metabolism* TEDDY T1D-maturation paper (~Sept 2026) are noted as off-list.
+- New unconfirmed lead: a microbiome re-identification study (94% self-match, n = 483) with no journal yet.
+
+PubMed E-utilities and several news hosts are outside the allowed network domains, so findings rely on WebSearch snippets.
