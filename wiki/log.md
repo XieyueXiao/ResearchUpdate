@@ -707,3 +707,13 @@ Lead housekeeping:
 - New unconfirmed lead: a microbiome re-identification study (94% self-match, n = 483) with no journal yet.
 
 PubMed E-utilities and several news hosts are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-06] FETCH daily scan → created wiki/changelog/fetch-2026-12-06.md
+Ran nine web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-05 fetch (a weekend window). **No new target-journal papers in the window.**
+
+Lead housekeeping:
+- Recirculating coverage of the Stanford *Nature* Hadza/Tsimane paper maps to the October 2026 record.
+- The gut "dark matter" review is off-list (*Microbiome and One Health*).
+- The microbiome re-identification lead now has a scale figure (291,881 public profiles; New Scientist, 2026-12-04), but the journal is still unconfirmed.
+
+PubMed E-utilities are outside the allowed network domains, so findings rely on WebSearch snippets.
