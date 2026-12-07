@@ -717,3 +717,10 @@ Lead housekeeping:
 - The microbiome re-identification lead now has a scale figure (291,881 public profiles; New Scientist, 2026-12-04), but the journal is still unconfirmed.
 
 PubMed E-utilities are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-07] FETCH daily scan → created wiki/changelog/fetch-2026-12-07.md
+Ran ten web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-06 fetch. **No target-journal papers were dated inside the 24-hour window**, but the scan turned up **two catch-up papers that earlier fetches missed**:
+- *Nature Microbiology* (2026-10-29): picobirnaviruses are RNA bacteriophages (Gan et al., doi:10.1038/s41564-026-02523-z).
+- *Cell Host & Microbe* (~2026-12-01): the Alberta fiber supplement RCT (AG / RS4 / MCC, n = 235); the DOI is still to be confirmed.
+
+The re-identification study's journal is still unconfirmed. PubMed E-utilities are outside the allowed network domains, so findings rely on WebSearch snippets.
