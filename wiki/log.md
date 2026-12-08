@@ -724,3 +724,13 @@ Ran ten web search queries across the target journals and news aggregators for g
 - *Cell Host & Microbe* (~2026-12-01): the Alberta fiber supplement RCT (AG / RS4 / MCC, n = 235); the DOI is still to be confirmed.
 
 The re-identification study's journal is still unconfirmed. PubMed E-utilities are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-08] FETCH daily scan → created wiki/changelog/fetch-2026-12-08.md
+Ran twelve web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-07 fetch. **No new target-journal papers in the window.**
+
+Lead housekeeping:
+- The Alberta fiber RCT title is resolved: Armet et al., *Cell Host & Microbe*. The reported DOI (10.1016/j.chom.2026.11.007) is from a secondary source and still needs checking.
+- The UCSD "genes influence others' microbiome" item maps to *Nature Communications*, 2025-12-18, so it is out of window.
+- The microbiome re-identification study's journal is still unconfirmed.
+
+PubMed, newswise.com, today.ucsd.edu and ugr.es are outside the allowed network domains, so findings rely on WebSearch snippets.
