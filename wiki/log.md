@@ -734,3 +734,10 @@ Lead housekeeping:
 - The microbiome re-identification study's journal is still unconfirmed.
 
 PubMed, newswise.com, today.ucsd.edu and ugr.es are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-09] FETCH daily scan → created wiki/changelog/fetch-2026-12-09.md
+Ran eleven web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-08 fetch. **No new target-journal papers in the window.**
+
+New lead: UVA methanogenic archaea (*M. smithii*, *M. stadtmanae*) protect mice against colitis. The news coverage is dated 2026-12-08, but only a bioRxiv preprint and a dissertation were found, so the journal is unconfirmed. The UCL GBA1–Parkinson's study is resurfacing but is *Nature Medicine*, April 2026, so out of window. The re-identification study's journal is still unconfirmed.
+
+PubMed, bytewire.news and 29news.com are outside the allowed network domains, so findings rely on WebSearch snippets.
