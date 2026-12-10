@@ -741,3 +741,10 @@ Ran eleven web search queries across the target journals and news aggregators fo
 New lead: UVA methanogenic archaea (*M. smithii*, *M. stadtmanae*) protect mice against colitis. The news coverage is dated 2026-12-08, but only a bioRxiv preprint and a dissertation were found, so the journal is unconfirmed. The UCL GBA1–Parkinson's study is resurfacing but is *Nature Medicine*, April 2026, so out of window. The re-identification study's journal is still unconfirmed.
 
 PubMed, bytewire.news and 29news.com are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-10] FETCH daily scan → created wiki/changelog/fetch-2026-12-10.md
+Ran thirteen web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-09 fetch. **No new target-journal papers in the window.**
+
+New lead: an *mSystems* paper, "Gut microbiome and body symptoms covary with lifestyle" (PMID 43146997, about 2026-12-07). It surfaced in a single snippet and its details are unverified. The Armet fiber RCT's full title was found, but its DOI is still unverified. The methanogenic archaea and re-identification venues are still unconfirmed.
+
+PubMed is outside the allowed network domains, so findings rely on WebSearch snippets.
