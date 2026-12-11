@@ -748,3 +748,10 @@ Ran thirteen web search queries across the target journals and news aggregators 
 New lead: an *mSystems* paper, "Gut microbiome and body symptoms covary with lifestyle" (PMID 43146997, about 2026-12-07). It surfaced in a single snippet and its details are unverified. The Armet fiber RCT's full title was found, but its DOI is still unverified. The methanogenic archaea and re-identification venues are still unconfirmed.
 
 PubMed is outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-11] FETCH daily scan → created wiki/changelog/fetch-2026-12-11.md
+Ran fifteen web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-10 fetch. **No new target-journal papers in the window.**
+
+Lead resolved: the methanogenic archaea / colitis study is Byrd, Kendall et al., *PNAS* 123(43):e2610622123, doi:10.1073/pnas.2610622123 (PMID 42900725), October 2026; the UVA press release on 2026-12-09 is what kept it surfacing. Recommended as the top ingest candidate — it would open an archaea page, a current gap. New lead: a *Nature Communications* pea-meal RCT on the duodenal microbiome (2026-12-04, DOI unconfirmed), distinct from the September pea-protein item. The *mSystems* lifestyle paper, the Armet fiber RCT DOI and the re-identification venue are still unverified.
+
+PubMed, Crossref, nature.com, news-medical.net and phys.org are outside the allowed network domains, so findings rely on WebSearch snippets.
