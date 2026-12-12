@@ -755,3 +755,10 @@ Ran fifteen web search queries across the target journals and news aggregators f
 Lead resolved: the methanogenic archaea / colitis study is Byrd, Kendall et al., *PNAS* 123(43):e2610622123, doi:10.1073/pnas.2610622123 (PMID 42900725), October 2026; the UVA press release on 2026-12-09 is what kept it surfacing. Recommended as the top ingest candidate — it would open an archaea page, a current gap. New lead: a *Nature Communications* pea-meal RCT on the duodenal microbiome (2026-12-04, DOI unconfirmed), distinct from the September pea-protein item. The *mSystems* lifestyle paper, the Armet fiber RCT DOI and the re-identification venue are still unverified.
 
 PubMed, Crossref, nature.com, news-medical.net and phys.org are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-12] FETCH daily scan → created wiki/changelog/fetch-2026-12-12.md
+Ran twelve web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-11 fetch. **No new target-journal papers in the window.**
+
+Lead resolved: the pea-meal duodenal microbiome RCT is *Nature Communications*, "Impact of pea-based meals on the duodenal microbiome, luminal metabolite and gut hormone responses: a randomised controlled trial", doi:10.1038/s41467-026-80177-5; now fully citable and the second ingest candidate after the *PNAS* methanogenic archaea paper. New mechanistic detail surfaced for the *Cell* stercobilinogen/MASH papers (*Fastidiosymbionella stercobilinogena*, *P. distasonis*, engineered *E. coli*), but titles and DOIs remain unconfirmed. Set aside: *P. goldsteinii* bone-loss paper (*Med*, not a target journal). The *mSystems* lifestyle paper, the Armet fiber RCT DOI and the re-identification venue are still unverified.
+
+EurekAlert, PubMed and nature.com are outside the allowed network domains, so findings rely on WebSearch snippets.
