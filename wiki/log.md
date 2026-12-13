@@ -762,3 +762,10 @@ Ran twelve web search queries across the target journals and news aggregators fo
 Lead resolved: the pea-meal duodenal microbiome RCT is *Nature Communications*, "Impact of pea-based meals on the duodenal microbiome, luminal metabolite and gut hormone responses: a randomised controlled trial", doi:10.1038/s41467-026-80177-5; now fully citable and the second ingest candidate after the *PNAS* methanogenic archaea paper. New mechanistic detail surfaced for the *Cell* stercobilinogen/MASH papers (*Fastidiosymbionella stercobilinogena*, *P. distasonis*, engineered *E. coli*), but titles and DOIs remain unconfirmed. Set aside: *P. goldsteinii* bone-loss paper (*Med*, not a target journal). The *mSystems* lifestyle paper, the Armet fiber RCT DOI and the re-identification venue are still unverified.
 
 EurekAlert, PubMed and nature.com are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-13] FETCH daily scan → created wiki/changelog/fetch-2026-12-13.md
+Ran seven web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-12 fetch. **No new target-journal papers in the window.**
+
+Lead resolved: the Armet et al. fiber RCT is *Cell Host & Microbe*, "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial", doi:10.1016/j.chom.2026.11.007; now the second ingest candidate after the *PNAS* methanogenic archaea paper. Also noted: Thompson et al. harmonized IBD metagenomics (*Gastroenterology*, online July 2026, Dec print issue). Set aside: *SLEEP* evenness/sleep study (not a target journal). The *mSystems* lifestyle paper, the re-identification venue and the *Cell* stercobilinogen DOIs are still unverified.
+
+PubMed and nature.com are outside the allowed network domains, so findings rely on WebSearch snippets.
