@@ -769,3 +769,10 @@ Ran seven web search queries across the target journals and news aggregators for
 Lead resolved: the Armet et al. fiber RCT is *Cell Host & Microbe*, "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial", doi:10.1016/j.chom.2026.11.007; now the second ingest candidate after the *PNAS* methanogenic archaea paper. Also noted: Thompson et al. harmonized IBD metagenomics (*Gastroenterology*, online July 2026, Dec print issue). Set aside: *SLEEP* evenness/sleep study (not a target journal). The *mSystems* lifestyle paper, the re-identification venue and the *Cell* stercobilinogen DOIs are still unverified.
 
 PubMed and nature.com are outside the allowed network domains, so findings rely on WebSearch snippets.
+
+## [2026-12-14] FETCH daily scan → created wiki/changelog/fetch-2026-12-14.md
+Ran nine web search queries across the target journals and news aggregators for gut microbiome papers since the 2026-12-13 fetch. **No new target-journal papers in the window.**
+
+Lead advanced: the *Cell* stercobilinogen/MASH paper now has a candidate title and DOI — "An engineered probiotic synthesizes stercobilinogen for MASH therapy" (Zhuo et al., Peking University), doi:10.1016/j.cell.2026.11.007 — from a single citation snippet, so it still needs corroboration; the companion HitMind enzyme-activity paper remains unconfirmed. Also recorded: the UC San Diego centenarian BSH / insulin-sensitivity study (*Cell Metabolism*, not a target journal) for its bile-acid mechanism overlap. Set aside: "super peas" coverage (the already-recorded *Nat Commun* pea-meal RCT), an unattributed resistance-gene lab framework, an infant microbiome/cognition release with no named journal, and a *Frontiers in Oncology* biliary paper.
+
+Medical Xpress, PubMed and nature.com are outside the allowed network domains, so findings rely on WebSearch snippets.
