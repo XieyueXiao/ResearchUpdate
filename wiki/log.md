@@ -846,3 +846,8 @@ nature.com, PubMed and other publisher sites are outside the allowed network dom
 Ran 47 web search queries, many restricted to publisher domains, for gut microbiome papers since the 2026-12-27 fetch. **No target-journal papers dated 2026-12-27 or 2026-12-28 found.** **4 catch-up papers** missed by earlier fetches: gut microbiome after acute pancreatitis (*mSystems*, 2026-12-22, doi:10.1128/msystems.00908-26); patient-specific pathobionts in IBD (*Gut*, doi:10.1136/gutjnl-2026-339262); microbial ligands for intestinal GPCRs (*Cell Host & Microbe*, doi:10.1016/j.chom.2026.10.002); microbial lipid gene map (*Gut Microbes*, doi:10.1080/19490976.2026.2756735). Four new ingest candidates added (one optional). The *Gut Microbes* *E. coli* paper flagged on 2026-12-27 is still unreviewed: the search tool refused the query under its usage policy.
 
 Publisher sites and PubMed were not opened, so findings rely on WebSearch snippets.
+
+## [2026-12-29] FETCH daily scan → created wiki/changelog/fetch-2026-12-29.md
+Ran 44 web search queries, many restricted to publisher domains or PubMed, for gut microbiome papers since the 2026-12-28 fetch. **1 new target-journal paper:** antibiotics reduce colonic *Ido1*, with incomplete recovery after microbiota restoration (*Cell Reports*, 2026-12-28, doi:10.1016/j.celrep.2026.118546). **5 catch-up papers** missed by earlier fetches: clofazimine in colitis-associated cancer, IDO1–AhR and *Alistipes inops*, enterotoxigenic *B. fragilis* in alcoholic liver disease (all *Gut Microbes*); torpor and the gut microbiota (*Cell Reports*); engineered Lachnospiraceae (*Nature Microbiology*). Six new ingest candidates added (two optional).
+
+Publisher sites and PubMed were not opened, so findings rely on WebSearch snippets.
