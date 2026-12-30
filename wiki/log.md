@@ -851,3 +851,8 @@ Publisher sites and PubMed were not opened, so findings rely on WebSearch snippe
 Ran 44 web search queries, many restricted to publisher domains or PubMed, for gut microbiome papers since the 2026-12-28 fetch. **1 new target-journal paper:** antibiotics reduce colonic *Ido1*, with incomplete recovery after microbiota restoration (*Cell Reports*, 2026-12-28, doi:10.1016/j.celrep.2026.118546). **5 catch-up papers** missed by earlier fetches: clofazimine in colitis-associated cancer, IDO1–AhR and *Alistipes inops*, enterotoxigenic *B. fragilis* in alcoholic liver disease (all *Gut Microbes*); torpor and the gut microbiota (*Cell Reports*); engineered Lachnospiraceae (*Nature Microbiology*). Six new ingest candidates added (two optional).
 
 Publisher sites and PubMed were not opened, so findings rely on WebSearch snippets.
+
+## [2026-12-30] FETCH daily scan → created wiki/changelog/fetch-2026-12-30.md
+Ran 41 web search queries, many restricted to publisher domains or PubMed, for gut microbiome papers since the 2026-12-29 fetch. **2 new target-journal papers:** microbiota composition and blood-stage malaria immunity (*Cell Reports*, 2026-12-30, S2211-1247(26)01603-7); strain-specific conversion of inulin to pentadecanoic acid (*Gut Microbes*, 2026-12-29, doi:10.1080/19490976.2026.2784577). **3 catch-up papers** missed by earlier fetches: feeding mode, prebiotics and infant colonic motility (*Nature Communications*, 2026-12-24, journal DOI not found); secondary bile acids in lupus, and IL-22/neutrophil-driven anti-commensal IgG (both *Gut Microbes*). Five new ingest candidates added. One query was refused by the search tool.
+
+PubMed was blocked by network settings and publisher sites were not opened, so findings rely on WebSearch snippets.
